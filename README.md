@@ -2,7 +2,7 @@
 
 > "Algo tan simple puede proteger tu servidor real sin VPN"
 
-**Autor:** Sergio García Roldán
+**Autor:** Sserch
 **Entorno:** Ubuntu Desktop 24.04 · Oracle VirtualBox
 
 ---
